@@ -1,0 +1,121 @@
+/* Open Horizon homepage concept */
+.d5 {
+  --horizon-ink: #0d1526;
+  --horizon-blue: #67bfff;
+  background: #e6f2fd;
+  color: var(--horizon-ink);
+}
+.d5 .rbar { background: #f0f7fe; }
+.d5 .home-concept-note { color: #435a74; }
+.horizon-frame {
+  position: relative;
+  width: min(calc(100% - 48px), 1320px);
+  margin: clamp(16px, 3vw, 40px) auto;
+  border: 5px solid #f5faff;
+  border-radius: 24px;
+  background: #f5faff;
+  overflow: clip;
+  box-shadow: 0 18px 55px rgb(27 70 113 / 15%);
+}
+.d5 .horizon-header { position: absolute; inset: 0 0 auto; top: 0; background: transparent; }
+.d5 .horizon-header .sh-in { width: auto; margin: 16px 24px 0; min-height: 62px; max-width: none; }
+.d5 .horizon-header .brand { padding-block: 5px; }
+.d5 .horizon-header .nav { display: contents; }
+.d5 .horizon-header .nav ul {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 12px;
+  padding: 2px 16px;
+  border: 1px solid #accee964;
+  border-radius: 999px;
+  background: #172d48e8;
+}
+.d5 .horizon-header .nav ul a { color: #f5faff; font-size: 13px; padding: 9px 2px; white-space: nowrap; }
+.d5 .horizon-header .nav > .btn { font-size: 13px; border-radius: 999px; }
+.horizon-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: clamp(470px, 42vw, 625px);
+  background: #132a47;
+  border-radius: 19px;
+  overflow: hidden;
+}
+.horizon-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 47%; z-index: -2; }
+.horizon-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(10 24 47 / 95%), rgb(10 24 47 / 32%) 50%, rgb(10 24 47 / 22%) 70%, rgb(10 24 47 / 78%)),
+    linear-gradient(90deg, rgb(10 24 47 / 49%), transparent 72%);
+}
+.horizon-hero-content { display: grid; grid-template-columns: minmax(0, 1fr) minmax(270px, 325px); align-items: end; gap: 24px; padding: 100px clamp(24px, 4vw, 62px) clamp(24px, 4vw, 50px); }
+.horizon-intro { color: #f5faff; }
+.horizon-intro h1 { color: #f5faff; font-size: clamp(44px, 5.7vw, 85px); line-height: .98; font-weight: 540; letter-spacing: -.06em; max-width: 13ch; margin: 13px 0 18px; }
+.horizon-intro p { max-width: 43ch; margin: 0; font-size: clamp(15px, 1.5vw, 20px); color: #e1effc; }
+.horizon-intro p:first-child { display: inline-block; padding: 5px 12px; border: 1px solid #c6e5ff87; border-radius: 999px; background: #183453b5; font-size: 13px; }
+.horizon-glass {
+  color: #f5faff;
+  background: #172d48eb;
+  border: 1px solid #a1c7e88c;
+  border-radius: 17px;
+  padding: 17px;
+  box-shadow: 0 12px 42px rgb(6 19 33 / 26%);
+}
+@supports (backdrop-filter: blur(14px)) {
+  .horizon-glass, .d5 .horizon-header .nav ul { background: #192e4b9e; backdrop-filter: blur(15px) saturate(140%); }
+}
+.horizon-glass h2 { font-size: 16px; margin: 0 0 12px; color: #f5faff; }
+.horizon-glass a {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  min-height: 43px;
+  padding: 7px 11px;
+  margin-top: 7px;
+  border: 1px solid #b5d5f246;
+  border-radius: 8px;
+  background: #111f36b0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.horizon-glass a:hover { background: #183b65; }
+.horizon-glass .horizon-rates { background: var(--horizon-blue); color: #0d1526; }
+.horizon-glass .horizon-rates:hover { background: #93d2ff; }
+.d5 .horizon-proof { padding-block: 24px 18px; background: transparent; }
+.horizon-work { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(22px, 5vw, 80px); padding: clamp(30px, 6vw, 85px); }
+.horizon-work h2 { font-size: clamp(31px, 4vw, 55px); line-height: 1.02; letter-spacing: -.055em; }
+.horizon-work p { color: #435a74; max-width: 39ch; }
+.horizon-gallery { display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: repeat(2, minmax(115px, 15vw)); gap: 9px; }
+.horizon-gallery > img { grid-row: 1 / span 2; }
+.horizon-gallery > img, .horizon-gallery a { height: 100%; width: 100%; min-width: 0; border-radius: 12px; object-fit: cover; overflow: hidden; }
+.horizon-gallery a { position: relative; color: #fff; }
+.horizon-gallery a img { width: 100%; height: 100%; object-fit: cover; }
+.horizon-gallery span { position: absolute; inset: auto 0 0; background: #0d1526e0; padding: 8px; font-size: 13px; overflow-wrap: anywhere; }
+@media (min-width: 1050px) {
+  .hub-cc:has(.cc:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 561px) and (max-width: 1049px) {
+  .hub-cc:has(.cc:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .d5 .horizon-header .sh-in { width: auto; margin: 8px 14px 0; }
+  .d5 .horizon-header .nav:not(.open) { display: none; }
+  .d5 .horizon-header .menu-b { display: inline-flex; border-radius: 999px; background: #132a47e8; }
+  .d5 .horizon-header .nav.open { position: absolute; inset: 71px 14px auto; display: grid; gap: 12px; padding: 12px; background: #132a47f4; border-radius: 14px; }
+  .d5 .horizon-header .nav ul { position: static; display: grid; transform: none; background: transparent; border: 0; border-radius: 0; }
+  .d5 .horizon-header .nav ul a { white-space: normal; }
+}
+@media (max-width: 640px) {
+  .horizon-frame { width: calc(100% - 20px); border-width: 3px; border-radius: 19px; }
+  .horizon-hero-content, .horizon-work { grid-template-columns: minmax(0, 1fr); }
+  .horizon-hero-content { padding-top: clamp(180px, 32vh, 250px); gap: 18px; }
+  .horizon-backdrop { object-position: 60% center; }
+  .horizon-intro h1 { max-width: 12ch; }
+}
