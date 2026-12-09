@@ -777,7 +777,7 @@ function invalid(input, msgEl, text) { input.setAttribute('aria-invalid', text ?
 
 function chrome(root) {
   const lab = $('#labels', root);
-  if (lab) { lab.checked = store.get('cdm-labels') !== 'off'; document.documentElement.classList.toggle('nolabels', !lab.checked);
+  if (lab) { lab.checked = store.get('cdm-labels') === 'on'; document.documentElement.classList.toggle('nolabels', !lab.checked);
     lab.addEventListener('change', () => { document.documentElement.classList.toggle('nolabels', !lab.checked); store.set('cdm-labels', lab.checked ? 'on' : 'off'); }); }
   const nb = $('.rb-notes', root), notes = $('#notes', root);
   if (nb && notes) {
