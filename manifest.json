@@ -1,0 +1,2363 @@
+{
+  "generated": "2026-12-09",
+  "concepts": {
+    "d1": "/-designs/design-one/",
+    "d2": "/-designs/design-two/"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home",
+      "template": "home",
+      "group": "Home",
+      "copyStatus": "Draft for Lance: H1 and support line from the brief",
+      "sources": [
+        "https://cdmdirect.com.au/"
+      ]
+    },
+    {
+      "path": "/care-operations/",
+      "title": "Care Operations",
+      "template": "care",
+      "group": "Care Operations",
+      "copyStatus": "Source-backed draft",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/rostering-as-a-service/",
+        "https://cdmdirect.com.au/aged-care-ndis-sick-call-rostering/"
+      ]
+    },
+    {
+      "path": "/care-operations/rostering/",
+      "title": "Rostering & Workforce Coordination",
+      "template": "rostering",
+      "group": "Care Operations",
+      "copyStatus": "Source-backed draft",
+      "sources": [
+        "https://cdmdirect.com.au/aged-care-ndis-sick-call-rostering/",
+        "https://cdmdirect.com.au/solutions/rostering-as-a-service/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/",
+      "title": "Automotive & Fleet",
+      "template": "auto",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Source-backed draft",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/roadside-assistance/",
+      "title": "Roadside Assistance",
+      "template": "roadside",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Source-backed draft",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/roadside-assistance/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/dealerships/",
+      "title": "Dealerships",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/dealerships/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/fleet-mobility/",
+      "title": "Fleet & Mobility",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/fleet-mobility/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/driver-readiness/",
+      "title": "Driver Readiness",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/oem-importers/",
+      "title": "OEM & Importers",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/oem-importers/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/parts-aftermarket/",
+      "title": "Parts & Aftermarket",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/parts-aftermarket/"
+      ]
+    },
+    {
+      "path": "/automotive-fleet/heavy-vehicles/",
+      "title": "Heavy Vehicles",
+      "template": "segment",
+      "group": "Automotive & Fleet",
+      "copyStatus": "Short source-based summary; CDM to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/industries/automotive/heavy-vehicles/"
+      ]
+    },
+    {
+      "path": "/pricing/",
+      "title": "Pricing",
+      "template": "pricing",
+      "group": "Pricing",
+      "copyStatus": "Structure only: rates, inclusions and tax treatment awaiting CDM",
+      "sources": []
+    },
+    {
+      "path": "/resources/",
+      "title": "Resources",
+      "template": "resources",
+      "group": "Resources",
+      "copyStatus": "Titles and excerpts from the live site",
+      "sources": [
+        "https://cdmdirect.com.au/resources/"
+      ]
+    },
+    {
+      "path": "/resources/articles/",
+      "title": "Articles",
+      "template": "index",
+      "group": "Resources",
+      "copyStatus": "Titles and excerpts from the live site",
+      "sources": [
+        "https://cdmdirect.com.au/category/blog/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/",
+      "title": "Case studies",
+      "template": "index",
+      "group": "Resources",
+      "copyStatus": "Titles and excerpts from the live site",
+      "sources": [
+        "https://cdmdirect.com.au/category/case-studies/"
+      ]
+    },
+    {
+      "path": "/resources/category/blog/",
+      "title": "Blog category",
+      "template": "index",
+      "group": "Resources",
+      "copyStatus": "Archive: decision pending",
+      "sources": [
+        "https://cdmdirect.com.au/category/blog/"
+      ]
+    },
+    {
+      "path": "/resources/category/case-studies/",
+      "title": "Case Studies category",
+      "template": "index",
+      "group": "Resources",
+      "copyStatus": "Archive: decision pending",
+      "sources": [
+        "https://cdmdirect.com.au/category/case-studies/"
+      ]
+    },
+    {
+      "path": "/resources/category/uncategorized/",
+      "title": "Uncategorised category",
+      "template": "index",
+      "group": "Resources",
+      "copyStatus": "Archive: decision pending",
+      "sources": [
+        "https://cdmdirect.com.au/category/uncategorized/"
+      ]
+    },
+    {
+      "path": "/resources/articles/7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore/",
+      "title": "7 administrative roles in Aged Care and NDIS you could fill offshore",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore/"
+      ]
+    },
+    {
+      "path": "/resources/articles/ai-assisted-contact-centres-the-iron-man-principle-in-practice/",
+      "title": "AI agent assist in our contact centre, in practice",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/ai-assisted-contact-centres-the-iron-man-principle-in-practice/"
+      ]
+    },
+    {
+      "path": "/resources/articles/fleet-downtime-readiness-gap/",
+      "title": "Is there untapped capacity in your existing fleet?",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/fleet-downtime-readiness-gap/"
+      ]
+    },
+    {
+      "path": "/resources/articles/ndis-december-2026-double-whammy/",
+      "title": "The December NDIS Double Whammy – higher costs, less time (and a small present)",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/ndis-december-2026-double-whammy/"
+      ]
+    },
+    {
+      "path": "/resources/articles/aged-care-ndis-sick-call-rostering/",
+      "title": "Filling the shift is only half the job in Aged Care and NDIS rostering",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/aged-care-ndis-sick-call-rostering/"
+      ]
+    },
+    {
+      "path": "/resources/articles/fuel-cost-recovery-2026-freight-buyers-carriers/",
+      "title": "Fuel cost recovery restarts on 23 November – who’s checking the numbers?",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/fuel-cost-recovery-2026-freight-buyers-carriers/"
+      ]
+    },
+    {
+      "path": "/resources/articles/the-process-of-database-cleaning/",
+      "title": "The Process of Database Cleaning",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/the-process-of-database-cleaning/"
+      ]
+    },
+    {
+      "path": "/resources/articles/why-should-you-invest-in-improving-your-customer-service/",
+      "title": "Why Should You Invest in Improving Your Customer Service",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/why-should-you-invest-in-improving-your-customer-service/"
+      ]
+    },
+    {
+      "path": "/resources/articles/outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise/",
+      "title": "Outsourcing to Fiji: Why your contact centre can flourish in this Pacific paradise",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise/"
+      ]
+    },
+    {
+      "path": "/resources/articles/is-offshore-labour-hire-the-answer-to-your-recruitment-woes/",
+      "title": "Is offshore labour hire the answer to your recruitment woes?",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/is-offshore-labour-hire-the-answer-to-your-recruitment-woes/"
+      ]
+    },
+    {
+      "path": "/resources/articles/doing-business-in-fiji/",
+      "title": "Doing Business in Fiji",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/doing-business-in-fiji/"
+      ]
+    },
+    {
+      "path": "/resources/articles/outsource-offshore-or-automate/",
+      "title": "Outsource, Offshore, or Automate?",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/outsource-offshore-or-automate/"
+      ]
+    },
+    {
+      "path": "/resources/articles/aged-care-workforce-costs/",
+      "title": "What Agency Staff Are Really Costing NDIS and Aged Care Providers (and How to Reduce It)",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Source-backed summary of the published post",
+      "sources": [
+        "https://cdmdirect.com.au/what-agency-staff-are-really-costing-ndis-and-aged-care-providers-and-how-to-reduce-it/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/scandia-outsourcing-customer-to-improve-grade-of-service/",
+      "title": "Scandia – outsourcing customer to improve grade of service",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/scandia-outsourcing-customer-to-improve-grade-of-service/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/nissan-headcount-reduction-while-handling-a-product-recall/",
+      "title": "Nissan – headcount reduction while handling a product recall",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/nissan-headcount-reduction-while-handling-a-product-recall/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/morrow-sodali-90000-complex-inbound-shareholder-calls/",
+      "title": "Morrow Sodali – 90,000+ complex inbound shareholder calls",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/morrow-sodali-90000-complex-inbound-shareholder-calls/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/2900-inbound-research-calls/",
+      "title": "2,900 Inbound Research Calls",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/2900-inbound-research-calls/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/sterihealth-160-appointments-per-week/",
+      "title": "SteriHealth – 160 Appointments Per Week",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/sterihealth-160-appointments-per-week/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/credit24-live-chat-for-inbound-sales/",
+      "title": "Credit24 – live chat for inbound sales",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/credit24-live-chat-for-inbound-sales/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/100-increase-in-customer-survey-response/",
+      "title": "100% Increase in Customer Survey Response",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/100-increase-in-customer-survey-response/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/danoz-high-volume-order-processing-from-tv-ads/",
+      "title": "Danoz – high volume order processing from TV ads",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/danoz-high-volume-order-processing-from-tv-ads/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/edwards-lifesciences-outreach-to-healthcare-professionals/",
+      "title": "Edwards Lifesciences – outreach to healthcare professionals",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/edwards-lifesciences-outreach-to-healthcare-professionals/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/winc-reconnect-with-100s-of-trade-customers/",
+      "title": "Winc – reconnect with 100s of trade customers",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/winc-reconnect-with-100s-of-trade-customers/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/dtr-outbound-follow-up-increases-sales/",
+      "title": "DTR – outbound follow up increases sales",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/dtr-outbound-follow-up-increases-sales/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/100k-records-for-in-depth-customer-insights/",
+      "title": "100K Records for In-depth Customer Insights",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/100k-records-for-in-depth-customer-insights/"
+      ]
+    },
+    {
+      "path": "/resources/articles/navigating-data-privacy-compliance-for-remote-staffing-outsourcing/",
+      "title": "Navigating Data Privacy Compliance for Remote Staffing & Outsourcing",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/navigating-data-privacy-compliance-for-remote-staffing-outsourcing/"
+      ]
+    },
+    {
+      "path": "/resources/articles/meet-our-fiji-team/",
+      "title": "Meet Our Fiji Team",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/meet-our-fiji-team/"
+      ]
+    },
+    {
+      "path": "/resources/articles/remote-talent/",
+      "title": "Remote Talent",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/remote-talent/"
+      ]
+    },
+    {
+      "path": "/resources/articles/co-sourcing/",
+      "title": "Co-Sourcing",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/co-sourcing/"
+      ]
+    },
+    {
+      "path": "/resources/articles/back-up-and-overflow-support/",
+      "title": "Back Up and Overflow Support",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/back-up-and-overflow-support/"
+      ]
+    },
+    {
+      "path": "/resources/articles/how-to-solve-your-staff-shortage-issues-without-hiring-anyone/",
+      "title": "How to solve your staff shortage issues without hiring anyone",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/how-to-solve-your-staff-shortage-issues-without-hiring-anyone/"
+      ]
+    },
+    {
+      "path": "/resources/articles/managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service/",
+      "title": "Managing peak volumes by deflecting calls to digital channels and self-service",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service/"
+      ]
+    },
+    {
+      "path": "/resources/articles/6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre/",
+      "title": "6 Ways to Manage Peaks in Call Volumes in Your Contact Centre",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/dyson-ramping-up-a-product-recall-team-urgently/",
+      "title": "Dyson – ramping up a product recall team urgently",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/dyson-ramping-up-a-product-recall-team-urgently/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/torbay-lifestyle-care/",
+      "title": "Torbay Lifestyle & Care – Workforce Administration & Roster Management for Aged Care",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Source-backed summary of the published post",
+      "sources": [
+        "https://cdmdirect.com.au/torbay-lifestyle-care-workforce-administration-roster-management-for-aged-care/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/plungie-sales-support-for-global-growth/",
+      "title": "Plungie – Sales Support for Global Growth",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/plungie-sales-support-for-global-growth/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/battery-world/",
+      "title": "Battery World – Improved Call Handling, Maximized Customer Reach",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Source-backed summary of the published post",
+      "sources": [
+        "https://cdmdirect.com.au/battery-world-improved-call-handling-maximized-customer-reach/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/outsourcing-tech-support-customer-service-costs-cut-by-25-30/",
+      "title": "Outsourcing tech support & customer service costs cut by 25-30%",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/outsourcing-tech-support-customer-service-costs-cut-by-25-30/"
+      ]
+    },
+    {
+      "path": "/resources/case-studies/365-roadside-assist/",
+      "title": "365 Roadside Assist – 24/7 Support and Efficient Contractor Management",
+      "template": "case",
+      "group": "Resources",
+      "copyStatus": "Source-backed summary of the published post",
+      "sources": [
+        "https://cdmdirect.com.au/365-roadside-assist-24-7-support-and-efficient-contractor-management/"
+      ]
+    },
+    {
+      "path": "/resources/articles/unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce/",
+      "title": "Unlock Potential, Drive Innovation: 12 Strategies for Upskilling & Reskilling Your Workforce",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce/"
+      ]
+    },
+    {
+      "path": "/resources/articles/6-strategies-to-elevate-your-social-media-recruitment-game/",
+      "title": "6 Strategies to Elevate Your Social Media Recruitment Game",
+      "template": "article",
+      "group": "Resources",
+      "copyStatus": "Published title and excerpt; body carries over from WordPress",
+      "sources": [
+        "https://cdmdirect.com.au/6-strategies-to-elevate-your-social-media-recruitment-game/"
+      ]
+    },
+    {
+      "path": "/roles/",
+      "title": "Roles",
+      "template": "roles",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft for Kris and Lance)",
+      "sources": []
+    },
+    {
+      "path": "/roles/aged-care-rostering-coordinator/",
+      "title": "Aged Care Rostering Coordinator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/workforce-planning-analyst/",
+      "title": "Workforce Planning Analyst",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/aged-care-intake-officer/",
+      "title": "Aged Care Intake Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/ndis-claims-officer/",
+      "title": "NDIS Claims Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/care-sector-payroll-officer/",
+      "title": "Care Sector Payroll Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/worker-screening-and-credentials-officer/",
+      "title": "Worker Screening and Credentials Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/audit-evidence-coordinator/",
+      "title": "Audit Evidence Coordinator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/care-customer-service-officer/",
+      "title": "Care Customer Service Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/team-leader-care/",
+      "title": "Team Leader (Care)",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/driver-rostering-specialist/",
+      "title": "Driver Rostering Specialist",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/fit-to-drive-coordinator/",
+      "title": "Fit-to-Drive Coordinator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/chain-of-responsibility-administrator/",
+      "title": "Chain of Responsibility Administrator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/infringements-and-tolls-administrator/",
+      "title": "Infringements and Tolls Administrator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/freight-booking-officer/",
+      "title": "Freight Booking Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/track-and-trace-customer-service-officer/",
+      "title": "Track and Trace Customer Service Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/fleet-maintenance-scheduler/",
+      "title": "Fleet Maintenance Scheduler",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/freight-invoicing-officer/",
+      "title": "Freight Invoicing Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/team-leader-freight-and-fleet/",
+      "title": "Team Leader (Freight and Fleet)",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/business-development-centre-agent/",
+      "title": "Business Development Centre Agent",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/finance-and-insurance-document-administrator/",
+      "title": "Finance and Insurance Document Administrator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/service-booking-coordinator/",
+      "title": "Service Booking Coordinator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/parts-interpreter-remote/",
+      "title": "Parts Interpreter (Remote)",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/warranty-claims-administrator/",
+      "title": "Warranty Claims Administrator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/oem-customer-relations-officer/",
+      "title": "OEM Customer Relations Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/roadside-assistance-coordinator/",
+      "title": "Roadside Assistance Coordinator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/fleet-leasing-and-novated-lease-administrator/",
+      "title": "Fleet Leasing and Novated Lease Administrator",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/team-leader-automotive/",
+      "title": "Team Leader (Automotive)",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/customer-service-representative/",
+      "title": "Customer Service Representative",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/live-chat-and-email-support-officer/",
+      "title": "Live Chat and Email Support Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/data-entry-and-records-officer/",
+      "title": "Data Entry and Records Officer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/executive-and-operations-assistant/",
+      "title": "Executive and Operations Assistant",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/bookkeeper/",
+      "title": "Bookkeeper",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/quality-assurance-call-reviewer/",
+      "title": "Quality Assurance Call Reviewer",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/ai-workflow-assistant/",
+      "title": "AI Workflow Assistant",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/roles/reporting-and-dashboard-analyst/",
+      "title": "Reporting and Dashboard Analyst",
+      "template": "role",
+      "group": "Roles",
+      "copyStatus": "From the CDM role catalogue V131 (draft); CDM prices hidden until approved",
+      "sources": []
+    },
+    {
+      "path": "/about/",
+      "title": "About CDM & the Suva Team",
+      "template": "about",
+      "group": "Company",
+      "copyStatus": "Source-backed draft; team facts need CDM confirmation",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/our-team/"
+      ]
+    },
+    {
+      "path": "/book/",
+      "title": "Book an Operations Review",
+      "template": "book",
+      "group": "Company",
+      "copyStatus": "Demo flow; scheduler or dedicated page to confirm",
+      "sources": [
+        "https://cdmdirect.com.au/contact/"
+      ]
+    },
+    {
+      "path": "/privacy-policy/",
+      "title": "Privacy Policy",
+      "template": "privacy",
+      "group": "Utilities",
+      "copyStatus": "Links to the published policy during review",
+      "sources": [
+        "https://cdmdirect.com.au/privacy-policy/"
+      ]
+    },
+    {
+      "path": "/new-zealand/",
+      "title": "New Zealand (later phase)",
+      "template": "nz",
+      "group": "Utilities",
+      "copyStatus": "Structure only; Kris to review wording and rates",
+      "sources": []
+    },
+    {
+      "path": "/existing/rostering-as-a-service-white-paper/",
+      "title": "Rostering as a Service white paper",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/rostering-as-a-service-white-paper/"
+      ]
+    },
+    {
+      "path": "/existing/industries/healthcare-aged-care-ndis/",
+      "title": "Healthcare, Aged Care & NDIS",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/industries/healthcare-aged-care-ndis/"
+      ]
+    },
+    {
+      "path": "/existing/contact/",
+      "title": "Contact",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://cdmdirect.com.au/contact/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/outsourced-rostering-for-ndis-and-aged-care-providers/",
+      "title": "Outsourced Rostering for NDIS and Aged Care Providers",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/outsourced-rostering-for-ndis-and-aged-care-providers/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/finance-operations-back-office/",
+      "title": "Finance Operations & Back Office",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/finance-operations-back-office/"
+      ]
+    },
+    {
+      "path": "/existing/industries/startups-scale-ups/",
+      "title": "Startups & Scale-ups",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/industries/startups-scale-ups/"
+      ]
+    },
+    {
+      "path": "/existing/industries/bookkeeping-for-accountants/",
+      "title": "Bookkeeping for Accountants",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/industries/bookkeeping-for-accountants/"
+      ]
+    },
+    {
+      "path": "/existing/industries/financial-services-banking-insurance/",
+      "title": "Financial Services, Banking & Insurance",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/industries/financial-services-banking-insurance/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/driver-readiness/",
+      "title": "Driver Readiness (Solutions)",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/driver-readiness/"
+      ]
+    },
+    {
+      "path": "/existing/why-cdm/fiji-plus/",
+      "title": "Why Fiji",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/fiji-plus/"
+      ]
+    },
+    {
+      "path": "/existing/why-cdm/digital-fortress/",
+      "title": "Data security",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/digital-fortress/"
+      ]
+    },
+    {
+      "path": "/existing/why-cdm/brand-ambassador-programme/",
+      "title": "Brand Ambassador Programme",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/brand-ambassador-programme/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/startup-scale-up-bundle/",
+      "title": "Startup & Scale-up Bundle",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/startup-scale-up-bundle/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/remote-co-sourced-teams/",
+      "title": "Remote Co-sourced Teams",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/remote-co-sourced-teams/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/hyper-personalisation-engine/",
+      "title": "Hyper-personalisation Engine",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/hyper-personalisation-engine/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/",
+      "title": "Solutions",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/"
+      ]
+    },
+    {
+      "path": "/existing/industries/",
+      "title": "Industries",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/industries/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/fleet-readiness-as-a-service/",
+      "title": "Fleet Readiness as a Service",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/fleet-readiness-as-a-service/"
+      ]
+    },
+    {
+      "path": "/existing/solutions/customer-experience-outsourcing/",
+      "title": "Customer Experience Outsourcing",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/solutions/customer-experience-outsourcing/"
+      ]
+    },
+    {
+      "path": "/existing/why-cdm/integrated-ai-technology/",
+      "title": "Integrated AI Technology",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/integrated-ai-technology/"
+      ]
+    },
+    {
+      "path": "/existing/rostering-software-vs-outsourcing/",
+      "title": "Rostering Software vs Outsourcing",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/rostering-software-vs-outsourcing/"
+      ]
+    },
+    {
+      "path": "/existing/why-cdm/",
+      "title": "Why CDM Direct",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Confirmed URL; content slots until copy is supplied",
+      "sources": [
+        "https://cdmdirect.com.au/why-cdm/"
+      ]
+    },
+    {
+      "path": "/existing/raas-landing/",
+      "title": "Rostering landing page",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://cdmdirect.com.au/raas-landing/"
+      ]
+    },
+    {
+      "path": "/existing/grow/contact-centre-scorecard/",
+      "title": "Contact Centre Scorecard",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://grow.cdmdirect.com.au/contact-centre-scorecard"
+      ]
+    },
+    {
+      "path": "/existing/grow/automotive/",
+      "title": "Automotive campaign landing page",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://grow.cdmdirect.com.au/automotive"
+      ]
+    },
+    {
+      "path": "/existing/grow/automotive/dealerships/",
+      "title": "Dealerships campaign landing page",
+      "template": "existing",
+      "group": "Existing pages",
+      "copyStatus": "Short source-based summary",
+      "sources": [
+        "https://grow.cdmdirect.com.au/automotive/dealerships"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "id": 1,
+      "url": "https://cdmdirect.com.au/",
+      "title": "Home",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Retain path",
+      "proposedPath": "/",
+      "preview": "/",
+      "status": "Proposed: retain",
+      "decisionFlag": false,
+      "notes": "Reuse the current path in the proposed information architecture.",
+      "currentSlug": ""
+    },
+    {
+      "id": 2,
+      "url": "https://cdmdirect.com.au/rostering-as-a-service-white-paper/",
+      "title": "Rostering as a Service white paper",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review resource",
+      "proposedPath": "/resources/",
+      "preview": "/existing/rostering-as-a-service-white-paper/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Decide whether this white paper remains useful alongside the fuller rate guide.",
+      "currentSlug": "rostering-as-a-service-white-paper"
+    },
+    {
+      "id": 3,
+      "url": "https://cdmdirect.com.au/industries/healthcare-aged-care-ndis/",
+      "title": "Healthcare, Aged Care & NDIS",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/care-operations/",
+      "preview": "/existing/industries/healthcare-aged-care-ndis/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate the legacy URL for traffic and campaigns before choosing retention or redirect.",
+      "currentSlug": "industries/healthcare-aged-care-ndis"
+    },
+    {
+      "id": 4,
+      "url": "https://cdmdirect.com.au/contact/",
+      "title": "Contact",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Confirm booking route",
+      "proposedPath": "/book/",
+      "preview": "/existing/contact/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Review existing contact utility and campaign links before any URL change.",
+      "currentSlug": "contact"
+    },
+    {
+      "id": 5,
+      "url": "https://cdmdirect.com.au/solutions/outsourced-rostering-for-ndis-and-aged-care-providers/",
+      "title": "Outsourced Rostering for NDIS and Aged Care Providers",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/care-operations/",
+      "preview": "/existing/solutions/outsourced-rostering-for-ndis-and-aged-care-providers/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate the legacy URL for traffic and campaigns before choosing retention or redirect.",
+      "currentSlug": "solutions/outsourced-rostering-for-ndis-and-aged-care-providers"
+    },
+    {
+      "id": 6,
+      "url": "https://cdmdirect.com.au/industries/automotive/dealerships/",
+      "title": "Dealerships",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/dealerships/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/dealerships"
+    },
+    {
+      "id": 7,
+      "url": "https://cdmdirect.com.au/solutions/finance-operations-back-office/",
+      "title": "Finance Operations & Back Office",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/finance-operations-back-office/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions/finance-operations-back-office"
+    },
+    {
+      "id": 8,
+      "url": "https://cdmdirect.com.au/industries/startups-scale-ups/",
+      "title": "Startups & Scale-ups",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/industries/startups-scale-ups/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "industries/startups-scale-ups"
+    },
+    {
+      "id": 9,
+      "url": "https://cdmdirect.com.au/industries/bookkeeping-for-accountants/",
+      "title": "Bookkeeping for Accountants",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/industries/bookkeeping-for-accountants/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "industries/bookkeeping-for-accountants"
+    },
+    {
+      "id": 10,
+      "url": "https://cdmdirect.com.au/industries/financial-services-banking-insurance/",
+      "title": "Financial Services, Banking & Insurance",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/industries/financial-services-banking-insurance/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "industries/financial-services-banking-insurance"
+    },
+    {
+      "id": 11,
+      "url": "https://cdmdirect.com.au/driver-readiness/",
+      "title": "Driver Readiness",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/driver-readiness/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "driver-readiness"
+    },
+    {
+      "id": 12,
+      "url": "https://cdmdirect.com.au/solutions/driver-readiness/",
+      "title": "Driver Readiness (Solutions)",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/existing/solutions/driver-readiness/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "solutions/driver-readiness"
+    },
+    {
+      "id": 13,
+      "url": "https://cdmdirect.com.au/industries/automotive/",
+      "title": "Automotive",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive"
+    },
+    {
+      "id": 14,
+      "url": "https://cdmdirect.com.au/industries/automotive/heavy-vehicles/",
+      "title": "Heavy Vehicles",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/heavy-vehicles/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/heavy-vehicles"
+    },
+    {
+      "id": 15,
+      "url": "https://cdmdirect.com.au/industries/automotive/roadside-assistance/",
+      "title": "Roadside Assistance",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/roadside-assistance/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/roadside-assistance"
+    },
+    {
+      "id": 16,
+      "url": "https://cdmdirect.com.au/industries/automotive/fleet-mobility/",
+      "title": "Fleet & Mobility",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/fleet-mobility/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/fleet-mobility"
+    },
+    {
+      "id": 17,
+      "url": "https://cdmdirect.com.au/industries/automotive/oem-importers/",
+      "title": "OEM & Importers",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/oem-importers/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/oem-importers"
+    },
+    {
+      "id": 18,
+      "url": "https://cdmdirect.com.au/industries/automotive/parts-aftermarket/",
+      "title": "Parts & Aftermarket",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/automotive-fleet/parts-aftermarket/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "industries/automotive/parts-aftermarket"
+    },
+    {
+      "id": 19,
+      "url": "https://cdmdirect.com.au/why-cdm/fiji-plus/",
+      "title": "Fiji-Plus",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/existing/why-cdm/fiji-plus/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm/fiji-plus"
+    },
+    {
+      "id": 20,
+      "url": "https://cdmdirect.com.au/solutions/rostering-as-a-service/",
+      "title": "Rostering as a Service",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/care-operations/",
+      "preview": "/care-operations/rostering/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate the legacy URL for traffic and campaigns before choosing retention or redirect.",
+      "currentSlug": "solutions/rostering-as-a-service"
+    },
+    {
+      "id": 21,
+      "url": "https://cdmdirect.com.au/why-cdm/our-team/",
+      "title": "Our Team",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/about/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm/our-team"
+    },
+    {
+      "id": 22,
+      "url": "https://cdmdirect.com.au/why-cdm/digital-fortress/",
+      "title": "Digital Fortress",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/existing/why-cdm/digital-fortress/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm/digital-fortress"
+    },
+    {
+      "id": 23,
+      "url": "https://cdmdirect.com.au/why-cdm/brand-ambassador-programme/",
+      "title": "Brand Ambassador Programme",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/existing/why-cdm/brand-ambassador-programme/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm/brand-ambassador-programme"
+    },
+    {
+      "id": 24,
+      "url": "https://cdmdirect.com.au/solutions/startup-scale-up-bundle/",
+      "title": "Startup & Scale-up Bundle",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/startup-scale-up-bundle/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions/startup-scale-up-bundle"
+    },
+    {
+      "id": 25,
+      "url": "https://cdmdirect.com.au/solutions/remote-co-sourced-teams/",
+      "title": "Remote Co-sourced Teams",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/remote-co-sourced-teams/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions/remote-co-sourced-teams"
+    },
+    {
+      "id": 26,
+      "url": "https://cdmdirect.com.au/solutions/hyper-personalisation-engine/",
+      "title": "Hyper-personalisation Engine",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/hyper-personalisation-engine/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions/hyper-personalisation-engine"
+    },
+    {
+      "id": 27,
+      "url": "https://cdmdirect.com.au/solutions/",
+      "title": "Solutions",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions"
+    },
+    {
+      "id": 28,
+      "url": "https://cdmdirect.com.au/industries/",
+      "title": "Industries",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/industries/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "industries"
+    },
+    {
+      "id": 29,
+      "url": "https://cdmdirect.com.au/resources/",
+      "title": "Resources",
+      "titleSource": "Live site",
+      "type": "Page",
+      "treatment": "Retain path",
+      "proposedPath": "/resources/",
+      "preview": "/resources/",
+      "status": "Proposed: retain",
+      "decisionFlag": false,
+      "notes": "Reuse the current path in the proposed information architecture.",
+      "currentSlug": "resources"
+    },
+    {
+      "id": 30,
+      "url": "https://cdmdirect.com.au/solutions/fleet-readiness-as-a-service/",
+      "title": "Fleet Readiness as a Service",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/existing/solutions/fleet-readiness-as-a-service/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate each specialist URL before choosing retention or redirect.",
+      "currentSlug": "solutions/fleet-readiness-as-a-service"
+    },
+    {
+      "id": 31,
+      "url": "https://cdmdirect.com.au/solutions/care-operations/",
+      "title": "Care Operations",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/care-operations/",
+      "preview": "/care-operations/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate the legacy URL for traffic and campaigns before choosing retention or redirect.",
+      "currentSlug": "solutions/care-operations"
+    },
+    {
+      "id": 32,
+      "url": "https://cdmdirect.com.au/solutions/customer-experience-outsourcing/",
+      "title": "Customer Experience Outsourcing",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review legacy offer or directory",
+      "proposedPath": "",
+      "preview": "/existing/solutions/customer-experience-outsourcing/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm commercial and search role with CDM before proposing a destination.",
+      "currentSlug": "solutions/customer-experience-outsourcing"
+    },
+    {
+      "id": 33,
+      "url": "https://cdmdirect.com.au/why-cdm/integrated-ai-technology/",
+      "title": "Integrated AI Technology",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/existing/why-cdm/integrated-ai-technology/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm/integrated-ai-technology"
+    },
+    {
+      "id": 34,
+      "url": "https://cdmdirect.com.au/rostering-software-vs-outsourcing/",
+      "title": "Rostering Software vs Outsourcing",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Consolidate navigation",
+      "proposedPath": "/care-operations/",
+      "preview": "/existing/rostering-software-vs-outsourcing/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Evaluate the legacy URL for traffic and campaigns before choosing retention or redirect.",
+      "currentSlug": "rostering-software-vs-outsourcing"
+    },
+    {
+      "id": 35,
+      "url": "https://cdmdirect.com.au/why-cdm/",
+      "title": "Why CDM Direct",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Review operating model content",
+      "proposedPath": "/",
+      "preview": "/existing/why-cdm/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Reuse approved Suva, team or operating model content. Review existing URL individually.",
+      "currentSlug": "why-cdm"
+    },
+    {
+      "id": 36,
+      "url": "https://cdmdirect.com.au/privacy-policy/",
+      "title": "Privacy Policy",
+      "titleSource": "From URL, confirm",
+      "type": "Page",
+      "treatment": "Retain path",
+      "proposedPath": "/privacy-policy/",
+      "preview": "/privacy-policy/",
+      "status": "Proposed: retain",
+      "decisionFlag": false,
+      "notes": "Reuse the current path in the proposed information architecture.",
+      "currentSlug": "privacy-policy"
+    },
+    {
+      "id": 37,
+      "url": "https://cdmdirect.com.au/7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore/",
+      "title": "7 administrative roles in Aged Care and NDIS you could fill offshore",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore/",
+      "preview": "/resources/articles/7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "7-administrative-roles-in-aged-care-and-ndis-you-could-fill-offshore"
+    },
+    {
+      "id": 38,
+      "url": "https://cdmdirect.com.au/ai-assisted-contact-centres-the-iron-man-principle-in-practice/",
+      "title": "AI-Assisted Contact Centres – the Iron Man Principle in practice",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/ai-assisted-contact-centres-the-iron-man-principle-in-practice/",
+      "preview": "/resources/articles/ai-assisted-contact-centres-the-iron-man-principle-in-practice/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "ai-assisted-contact-centres-the-iron-man-principle-in-practice"
+    },
+    {
+      "id": 39,
+      "url": "https://cdmdirect.com.au/fleet-downtime-readiness-gap/",
+      "title": "Is there untapped capacity in your existing fleet?",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/fleet-downtime-readiness-gap/",
+      "preview": "/resources/articles/fleet-downtime-readiness-gap/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "fleet-downtime-readiness-gap"
+    },
+    {
+      "id": 40,
+      "url": "https://cdmdirect.com.au/ndis-december-2026-double-whammy/",
+      "title": "The December NDIS Double Whammy – higher costs, less time (and a small present)",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/ndis-december-2026-double-whammy/",
+      "preview": "/resources/articles/ndis-december-2026-double-whammy/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "ndis-december-2026-double-whammy"
+    },
+    {
+      "id": 41,
+      "url": "https://cdmdirect.com.au/aged-care-ndis-sick-call-rostering/",
+      "title": "Filling the shift is only half the job in Aged Care and NDIS rostering",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/aged-care-ndis-sick-call-rostering/",
+      "preview": "/resources/articles/aged-care-ndis-sick-call-rostering/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "aged-care-ndis-sick-call-rostering"
+    },
+    {
+      "id": 42,
+      "url": "https://cdmdirect.com.au/fuel-cost-recovery-2026-freight-buyers-carriers/",
+      "title": "Fuel cost recovery restarts on 23 November – who’s checking the numbers?",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/fuel-cost-recovery-2026-freight-buyers-carriers/",
+      "preview": "/resources/articles/fuel-cost-recovery-2026-freight-buyers-carriers/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "fuel-cost-recovery-2026-freight-buyers-carriers"
+    },
+    {
+      "id": 43,
+      "url": "https://cdmdirect.com.au/the-process-of-database-cleaning/",
+      "title": "The Process of Database Cleaning",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/the-process-of-database-cleaning/",
+      "preview": "/resources/articles/the-process-of-database-cleaning/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "the-process-of-database-cleaning"
+    },
+    {
+      "id": 44,
+      "url": "https://cdmdirect.com.au/why-should-you-invest-in-improving-your-customer-service/",
+      "title": "Why Should You Invest in Improving Your Customer Service",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/why-should-you-invest-in-improving-your-customer-service/",
+      "preview": "/resources/articles/why-should-you-invest-in-improving-your-customer-service/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "why-should-you-invest-in-improving-your-customer-service"
+    },
+    {
+      "id": 45,
+      "url": "https://cdmdirect.com.au/outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise/",
+      "title": "Outsourcing to Fiji: Why your contact centre can flourish in this Pacific paradise",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise/",
+      "preview": "/resources/articles/outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "outsourcing-to-fiji-why-your-contact-centre-can-flourish-in-this-pacific-paradise"
+    },
+    {
+      "id": 46,
+      "url": "https://cdmdirect.com.au/is-offshore-labour-hire-the-answer-to-your-recruitment-woes/",
+      "title": "Is offshore labour hire the answer to your recruitment woes?",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/is-offshore-labour-hire-the-answer-to-your-recruitment-woes/",
+      "preview": "/resources/articles/is-offshore-labour-hire-the-answer-to-your-recruitment-woes/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "is-offshore-labour-hire-the-answer-to-your-recruitment-woes"
+    },
+    {
+      "id": 47,
+      "url": "https://cdmdirect.com.au/doing-business-in-fiji/",
+      "title": "Doing Business in Fiji",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/doing-business-in-fiji/",
+      "preview": "/resources/articles/doing-business-in-fiji/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "doing-business-in-fiji"
+    },
+    {
+      "id": 48,
+      "url": "https://cdmdirect.com.au/outsource-offshore-or-automate/",
+      "title": "Outsource, Offshore, or Automate?",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/outsource-offshore-or-automate/",
+      "preview": "/resources/articles/outsource-offshore-or-automate/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "outsource-offshore-or-automate"
+    },
+    {
+      "id": 49,
+      "url": "https://cdmdirect.com.au/what-agency-staff-are-really-costing-ndis-and-aged-care-providers-and-how-to-reduce-it/",
+      "title": "What Agency Staff Are Really Costing NDIS and Aged Care Providers (and How to Reduce It)",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/what-agency-staff-are-really-costing-ndis-and-aged-care-providers-and-how-to-reduce-it/",
+      "preview": "/resources/articles/aged-care-workforce-costs/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "what-agency-staff-are-really-costing-ndis-and-aged-care-providers-and-how-to-reduce-it"
+    },
+    {
+      "id": 50,
+      "url": "https://cdmdirect.com.au/scandia-outsourcing-customer-to-improve-grade-of-service/",
+      "title": "Scandia – outsourcing customer to improve grade of service",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/scandia-outsourcing-customer-to-improve-grade-of-service/",
+      "preview": "/resources/case-studies/scandia-outsourcing-customer-to-improve-grade-of-service/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "scandia-outsourcing-customer-to-improve-grade-of-service"
+    },
+    {
+      "id": 51,
+      "url": "https://cdmdirect.com.au/nissan-headcount-reduction-while-handling-a-product-recall/",
+      "title": "Nissan – headcount reduction while handling a product recall",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Keep candidate",
+      "proposedPath": "/nissan-headcount-reduction-while-handling-a-product-recall/",
+      "preview": "/resources/case-studies/nissan-headcount-reduction-while-handling-a-product-recall/",
+      "status": "Proposed: keep, approval needed",
+      "decisionFlag": true,
+      "notes": "Link from /automotive-fleet/ and Resources if approved. Evidence candidate: Nissan historical case study.",
+      "currentSlug": "nissan-headcount-reduction-while-handling-a-product-recall"
+    },
+    {
+      "id": 52,
+      "url": "https://cdmdirect.com.au/morrow-sodali-90000-complex-inbound-shareholder-calls/",
+      "title": "Morrow Sodali – 90,000+ complex inbound shareholder calls",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/morrow-sodali-90000-complex-inbound-shareholder-calls/",
+      "preview": "/resources/case-studies/morrow-sodali-90000-complex-inbound-shareholder-calls/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "morrow-sodali-90000-complex-inbound-shareholder-calls"
+    },
+    {
+      "id": 53,
+      "url": "https://cdmdirect.com.au/2900-inbound-research-calls/",
+      "title": "2,900 Inbound Research Calls",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/2900-inbound-research-calls/",
+      "preview": "/resources/case-studies/2900-inbound-research-calls/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "2900-inbound-research-calls"
+    },
+    {
+      "id": 54,
+      "url": "https://cdmdirect.com.au/sterihealth-160-appointments-per-week/",
+      "title": "SteriHealth – 160 Appointments Per Week",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/sterihealth-160-appointments-per-week/",
+      "preview": "/resources/case-studies/sterihealth-160-appointments-per-week/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "sterihealth-160-appointments-per-week"
+    },
+    {
+      "id": 55,
+      "url": "https://cdmdirect.com.au/credit24-live-chat-for-inbound-sales/",
+      "title": "Credit24 – live chat for inbound sales",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/credit24-live-chat-for-inbound-sales/",
+      "preview": "/resources/case-studies/credit24-live-chat-for-inbound-sales/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "credit24-live-chat-for-inbound-sales"
+    },
+    {
+      "id": 56,
+      "url": "https://cdmdirect.com.au/100-increase-in-customer-survey-response/",
+      "title": "100% Increase in Customer Survey Response",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/100-increase-in-customer-survey-response/",
+      "preview": "/resources/case-studies/100-increase-in-customer-survey-response/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "100-increase-in-customer-survey-response"
+    },
+    {
+      "id": 57,
+      "url": "https://cdmdirect.com.au/danoz-high-volume-order-processing-from-tv-ads/",
+      "title": "Danoz – high volume order processing from TV ads",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/danoz-high-volume-order-processing-from-tv-ads/",
+      "preview": "/resources/case-studies/danoz-high-volume-order-processing-from-tv-ads/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "danoz-high-volume-order-processing-from-tv-ads"
+    },
+    {
+      "id": 58,
+      "url": "https://cdmdirect.com.au/edwards-lifesciences-outreach-to-healthcare-professionals/",
+      "title": "Edwards Lifesciences – outreach to healthcare professionals",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/edwards-lifesciences-outreach-to-healthcare-professionals/",
+      "preview": "/resources/case-studies/edwards-lifesciences-outreach-to-healthcare-professionals/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "edwards-lifesciences-outreach-to-healthcare-professionals"
+    },
+    {
+      "id": 59,
+      "url": "https://cdmdirect.com.au/winc-reconnect-with-100s-of-trade-customers/",
+      "title": "Winc – reconnect with 100s of trade customers",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/winc-reconnect-with-100s-of-trade-customers/",
+      "preview": "/resources/case-studies/winc-reconnect-with-100s-of-trade-customers/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "winc-reconnect-with-100s-of-trade-customers"
+    },
+    {
+      "id": 60,
+      "url": "https://cdmdirect.com.au/dtr-outbound-follow-up-increases-sales/",
+      "title": "DTR – outbound follow up increases sales",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/dtr-outbound-follow-up-increases-sales/",
+      "preview": "/resources/case-studies/dtr-outbound-follow-up-increases-sales/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "dtr-outbound-follow-up-increases-sales"
+    },
+    {
+      "id": 61,
+      "url": "https://cdmdirect.com.au/100k-records-for-in-depth-customer-insights/",
+      "title": "100K Records for In-depth Customer Insights",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/100k-records-for-in-depth-customer-insights/",
+      "preview": "/resources/case-studies/100k-records-for-in-depth-customer-insights/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "100k-records-for-in-depth-customer-insights"
+    },
+    {
+      "id": 62,
+      "url": "https://cdmdirect.com.au/navigating-data-privacy-compliance-for-remote-staffing-outsourcing/",
+      "title": "Navigating Data Privacy Compliance for Remote Staffing & Outsourcing",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/navigating-data-privacy-compliance-for-remote-staffing-outsourcing/",
+      "preview": "/resources/articles/navigating-data-privacy-compliance-for-remote-staffing-outsourcing/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "navigating-data-privacy-compliance-for-remote-staffing-outsourcing"
+    },
+    {
+      "id": 63,
+      "url": "https://cdmdirect.com.au/meet-our-fiji-team/",
+      "title": "Meet Our Fiji Team",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/meet-our-fiji-team/",
+      "preview": "/resources/articles/meet-our-fiji-team/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "meet-our-fiji-team"
+    },
+    {
+      "id": 64,
+      "url": "https://cdmdirect.com.au/remote-talent/",
+      "title": "Remote Talent",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/remote-talent/",
+      "preview": "/resources/articles/remote-talent/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "remote-talent"
+    },
+    {
+      "id": 65,
+      "url": "https://cdmdirect.com.au/co-sourcing/",
+      "title": "Co-Sourcing",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/co-sourcing/",
+      "preview": "/resources/articles/co-sourcing/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "co-sourcing"
+    },
+    {
+      "id": 66,
+      "url": "https://cdmdirect.com.au/back-up-and-overflow-support/",
+      "title": "Back Up and Overflow Support",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/back-up-and-overflow-support/",
+      "preview": "/resources/articles/back-up-and-overflow-support/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "back-up-and-overflow-support"
+    },
+    {
+      "id": 67,
+      "url": "https://cdmdirect.com.au/how-to-solve-your-staff-shortage-issues-without-hiring-anyone/",
+      "title": "How to solve your staff shortage issues without hiring anyone",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/how-to-solve-your-staff-shortage-issues-without-hiring-anyone/",
+      "preview": "/resources/articles/how-to-solve-your-staff-shortage-issues-without-hiring-anyone/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "how-to-solve-your-staff-shortage-issues-without-hiring-anyone"
+    },
+    {
+      "id": 68,
+      "url": "https://cdmdirect.com.au/managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service/",
+      "title": "Managing peak volumes by deflecting calls to digital channels and self-service",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service/",
+      "preview": "/resources/articles/managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "managing-peak-volumes-by-deflecting-calls-to-digital-channels-and-self-service"
+    },
+    {
+      "id": 69,
+      "url": "https://cdmdirect.com.au/6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre/",
+      "title": "6 Ways to Manage Peaks in Call Volumes in Your Contact Centre",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre/",
+      "preview": "/resources/articles/6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "6-ways-to-manage-peaks-in-call-volumes-in-your-contact-centre"
+    },
+    {
+      "id": 70,
+      "url": "https://cdmdirect.com.au/dyson-ramping-up-a-product-recall-team-urgently/",
+      "title": "Dyson – ramping up a product recall team urgently",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/dyson-ramping-up-a-product-recall-team-urgently/",
+      "preview": "/resources/case-studies/dyson-ramping-up-a-product-recall-team-urgently/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "dyson-ramping-up-a-product-recall-team-urgently"
+    },
+    {
+      "id": 71,
+      "url": "https://cdmdirect.com.au/torbay-lifestyle-care-workforce-administration-roster-management-for-aged-care/",
+      "title": "Torbay Lifestyle & Care – Workforce Administration & Roster Management for Aged Care",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Keep candidate",
+      "proposedPath": "/torbay-lifestyle-care-workforce-administration-roster-management-for-aged-care/",
+      "preview": "/resources/case-studies/torbay-lifestyle-care/",
+      "status": "Proposed: keep, approval needed",
+      "decisionFlag": true,
+      "notes": "Link from /care-operations/ and Resources if approved. Evidence candidate: Torbay Lifestyle & Care.",
+      "currentSlug": "torbay-lifestyle-care-workforce-administration-roster-management-for-aged-care"
+    },
+    {
+      "id": 72,
+      "url": "https://cdmdirect.com.au/plungie-sales-support-for-global-growth/",
+      "title": "Plungie – Sales Support for Global Growth",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/plungie-sales-support-for-global-growth/",
+      "preview": "/resources/case-studies/plungie-sales-support-for-global-growth/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "plungie-sales-support-for-global-growth"
+    },
+    {
+      "id": 73,
+      "url": "https://cdmdirect.com.au/battery-world-improved-call-handling-maximized-customer-reach/",
+      "title": "Battery World – Improved Call Handling, Maximized Customer Reach",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Keep candidate",
+      "proposedPath": "/battery-world-improved-call-handling-maximized-customer-reach/",
+      "preview": "/resources/case-studies/battery-world/",
+      "status": "Proposed: keep, approval needed",
+      "decisionFlag": true,
+      "notes": "Link from /automotive-fleet/ and Resources if approved. Evidence candidate: Battery World.",
+      "currentSlug": "battery-world-improved-call-handling-maximized-customer-reach"
+    },
+    {
+      "id": 74,
+      "url": "https://cdmdirect.com.au/outsourcing-tech-support-customer-service-costs-cut-by-25-30/",
+      "title": "Outsourcing tech support & customer service costs cut by 25-30%",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/outsourcing-tech-support-customer-service-costs-cut-by-25-30/",
+      "preview": "/resources/case-studies/outsourcing-tech-support-customer-service-costs-cut-by-25-30/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "outsourcing-tech-support-customer-service-costs-cut-by-25-30"
+    },
+    {
+      "id": 75,
+      "url": "https://cdmdirect.com.au/365-roadside-assist-24-7-support-and-efficient-contractor-management/",
+      "title": "365 Roadside Assist – 24/7 Support and Efficient Contractor Management",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Keep candidate",
+      "proposedPath": "/365-roadside-assist-24-7-support-and-efficient-contractor-management/",
+      "preview": "/resources/case-studies/365-roadside-assist/",
+      "status": "Proposed: keep, approval needed",
+      "decisionFlag": true,
+      "notes": "Link from /automotive-fleet/ and Resources if approved. Evidence candidate: 365 Roadside Assist.",
+      "currentSlug": "365-roadside-assist-24-7-support-and-efficient-contractor-management"
+    },
+    {
+      "id": 76,
+      "url": "https://cdmdirect.com.au/unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce/",
+      "title": "Unlock Potential, Drive Innovation: 12 Strategies for Upskilling & Reskilling Your Workforce",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce/",
+      "preview": "/resources/articles/unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "unlock-potential-drive-innovation-12-strategies-for-upskilling-reskilling-your-workforce"
+    },
+    {
+      "id": 77,
+      "url": "https://cdmdirect.com.au/6-strategies-to-elevate-your-social-media-recruitment-game/",
+      "title": "6 Strategies to Elevate Your Social Media Recruitment Game",
+      "titleSource": "Live site",
+      "type": "Post",
+      "treatment": "Review article or case study",
+      "proposedPath": "/6-strategies-to-elevate-your-social-media-recruitment-game/",
+      "preview": "/resources/articles/6-strategies-to-elevate-your-social-media-recruitment-game/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Keep the source URL where relevant and update copy or internal links after editorial review.",
+      "currentSlug": "6-strategies-to-elevate-your-social-media-recruitment-game"
+    },
+    {
+      "id": 78,
+      "url": "https://cdmdirect.com.au/category/uncategorized/",
+      "title": "Uncategorized category",
+      "titleSource": "Live site",
+      "type": "Category",
+      "treatment": "Review archive",
+      "proposedPath": "",
+      "preview": "/resources/category/uncategorized/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Check indexation and whether the archive is useful before deciding on its treatment.",
+      "currentSlug": "category/uncategorized"
+    },
+    {
+      "id": 79,
+      "url": "https://cdmdirect.com.au/category/blog/",
+      "title": "Blog category",
+      "titleSource": "Live site",
+      "type": "Category",
+      "treatment": "Review archive",
+      "proposedPath": "",
+      "preview": "/resources/category/blog/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Check indexation and whether the archive is useful before deciding on its treatment.",
+      "currentSlug": "category/blog"
+    },
+    {
+      "id": 80,
+      "url": "https://cdmdirect.com.au/category/case-studies/",
+      "title": "Case-studies category",
+      "titleSource": "Live site",
+      "type": "Category",
+      "treatment": "Review archive",
+      "proposedPath": "",
+      "preview": "/resources/category/case-studies/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Check indexation and whether the archive is useful before deciding on its treatment.",
+      "currentSlug": "category/case-studies"
+    },
+    {
+      "id": 81,
+      "url": "https://cdmdirect.com.au/raas-landing/",
+      "title": "Rostering landing page",
+      "titleSource": "From URL, confirm",
+      "type": "Campaign / external",
+      "treatment": "Review separately",
+      "proposedPath": "/care-operations/",
+      "preview": "/existing/raas-landing/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm whether this diagnostic or landing page remains active in sales or ads before changing it.",
+      "currentSlug": "raas-landing"
+    },
+    {
+      "id": 82,
+      "url": "https://grow.cdmdirect.com.au/contact-centre-scorecard",
+      "title": "Contact Centre Scorecard",
+      "titleSource": "From URL, confirm",
+      "type": "Campaign / external",
+      "treatment": "Review separately",
+      "proposedPath": "/resources/",
+      "preview": "/existing/grow/contact-centre-scorecard/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm whether this diagnostic or landing page remains active in sales or ads before changing it.",
+      "currentSlug": "grow/contact-centre-scorecard"
+    },
+    {
+      "id": 83,
+      "url": "https://grow.cdmdirect.com.au/automotive",
+      "title": "Automotive campaign landing page",
+      "titleSource": "From URL, confirm",
+      "type": "Campaign / external",
+      "treatment": "Review separately",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/existing/grow/automotive/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm whether this diagnostic or landing page remains active in sales or ads before changing it.",
+      "currentSlug": "grow/automotive"
+    },
+    {
+      "id": 84,
+      "url": "https://grow.cdmdirect.com.au/automotive/dealerships",
+      "title": "Dealerships campaign landing page",
+      "titleSource": "From URL, confirm",
+      "type": "Campaign / external",
+      "treatment": "Review separately",
+      "proposedPath": "/automotive-fleet/",
+      "preview": "/existing/grow/automotive/dealerships/",
+      "status": "Decision pending",
+      "decisionFlag": true,
+      "notes": "Confirm whether this diagnostic or landing page remains active in sales or ads before changing it.",
+      "currentSlug": "grow/automotive/dealerships"
+    }
+  ]
+}
