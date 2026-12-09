@@ -1,0 +1,39 @@
+/* Recommended concept and the extended homepage sections. */
+.hub .cc-recommended { border-color: #2975b1; box-shadow: 0 0 0 1px #2975b1; }
+.hub .recommendation { display: inline-block; padding: 4px 9px; margin-bottom: 8px; border-radius: 999px; background: #d9edff; color: #123c61; font-weight: 700; font-size: 12px; }
+
+.horizon-section { padding: clamp(30px, 5vw, 72px) clamp(20px, 6vw, 85px); }
+.horizon-section h2, .motion-handover h2, .motion-plan h2 {
+  max-width: 22ch; margin-bottom: 10px; font-size: clamp(30px, 4vw, 54px); line-height: 1.02; letter-spacing: -.05em;
+}
+.horizon-section p { color: #405a73; }
+.horizon-section-head { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; align-items: end; margin-bottom: 24px; }
+.horizon-section-head > * { margin: 0; }
+.horizon-playbook { background: #e4f1fc; }
+.horizon-steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; }
+.horizon-steps li { padding: 20px; border: 1px solid #c5d8eb; border-radius: 14px; background: #f4faff; }
+.horizon-steps span { display: block; margin-bottom: 16px; color: #236497; font-weight: 700; font-size: 14px; }
+.horizon-steps h3, .horizon-stories h3, .horizon-role-list h3 { font-size: clamp(19px, 2vw, 27px); margin: 0 0 8px; }
+.horizon-steps p, .horizon-stories p, .horizon-final p { margin-bottom: 0; }
+.horizon-stories { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.horizon-stories article { border: 1px solid #cfdeec; border-radius: 16px; overflow: hidden; background: #f0f7ff; }
+.horizon-stories img { width: 100%; display: block; aspect-ratio: 2.4; object-fit: cover; object-position: center 35%; }
+.horizon-stories article > div { padding: clamp(15px, 3vw, 26px); }
+.horizon-stories article > div > p:first-child { margin-bottom: 8px; color: #176099; font-weight: 700; font-size: 14px; }
+.horizon-stories .tl { margin-top: 12px; display: inline-block; }
+.horizon-cost { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 26px; align-items: center; background: #10213a; color: #f4faff; }
+.horizon-cost h2, .horizon-cost h3 { color: #f4faff; }
+.horizon-cost p { color: #d1e4f7; }
+.horizon-role-list { padding: 22px; background: #1c3554; border: 1px solid #436989; border-radius: 14px; }
+.horizon-role-list a { display: flex; justify-content: space-between; gap: 10px; padding-block: 9px; border-bottom: 1px solid #436989; color: #bee7ff; }
+.horizon-final { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.d3 .motion-handover .wrap, .d3 .motion-plan .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(17px, 4vw, 65px); align-items: center; }
+.motion-handover p, .motion-plan p { color: #c6d8ec; margin-bottom: 0; }
+.motion-handover ol { margin: 0; padding-left: 24px; }
+.motion-handover li { padding: 12px 0 12px 8px; border-bottom: 1px solid #385574; }
+.motion-handover li::marker { color: #94d2ff; font-weight: 700; }
+.motion-handover h3 { margin-bottom: 5px; }
+.d3 .motion-plan { background: #142d49; }
+@media (max-width: 720px) {
+  .horizon-steps, .horizon-stories, .horizon-cost, .d3 .motion-handover .wrap, .d3 .motion-plan .wrap { grid-template-columns: minmax(0, 1fr); }
+}
