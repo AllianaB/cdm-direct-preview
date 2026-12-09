@@ -1,0 +1,15 @@
+.plan-homepages, .smap .hub-s { padding-block: 24px; }
+.plan-homepages h2, .smap .hub-s h2 { margin-bottom: 10px; }
+.plan-homepages ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.plan-homepages a {
+  display: block; height: 100%; padding: 14px; border: 1px solid #d5e3f0;
+  border-radius: 12px; color: #143452; background: #f3f7fc; text-decoration: none;
+}
+.plan-homepages a:hover { background: #e7f2ff; }
+.plan-homepages span { display: block; margin-top: 4px; color: #435a74; font-size: 13px; }
+.plan-homepages .plan-featured a { border-color: #3478ae; background: #e5f2ff; }
+.plan-homepages .plan-featured span { color: #175889; font-weight: 700; }
+.plan-intro { margin: 0 0 12px; color: var(--muted); }
+.smap .csel { margin-bottom: 16px; }
+@media (max-width: 920px) { .plan-homepages ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 405px) { .plan-homepages ul { grid-template-columns: minmax(0, 1fr); } }
