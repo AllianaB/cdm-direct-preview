@@ -119,3 +119,22 @@
   .horizon-backdrop { object-position: 60% center; }
   .horizon-intro h1 { max-width: 12ch; }
 }
+
+/* Preserve the logo artwork on the photo, without a backing tile. */
+.d5 .horizon-header .brand,
+.d5 .horizon-header .brand .logo {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  filter: none;
+}
+.d5 .horizon-backdrop { object-position: center top; }
+@media (max-width: 640px) {
+  .d5 .horizon-backdrop { object-position: 63% top; }
+}
+
+.horizon-glass a span {
+  flex: 0 0 8px; height: 8px; align-self: center;
+  border-top: 1px solid currentColor; border-right: 1px solid currentColor;
+  transform: rotate(45deg); font-size: 0;
+}

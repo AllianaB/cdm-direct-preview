@@ -1,0 +1,30 @@
+/* Staff costs are entered per person. The result always shows the whole team. */
+.site .price-review .hero h1 { max-width: none; }
+.price-review #compare, .price-review #rates, .price-review #guide { scroll-margin-top: 125px; }
+.price-review .price-board { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: stretch; }
+.price-review .price-board .calc { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.price-review .price-board .calc > .fld { display: grid; grid-template-columns: minmax(0, 1fr) minmax(110px, .7fr); gap: 2px 15px; align-items: center; min-width: 0; }
+.price-review .price-board .calc > .fld label { margin: 0; }
+.price-review .price-board .calc > .fld input { grid-area: 1 / 2 / span 2 / 3; border-radius: 8px; min-width: 0; }
+.price-review .price-board .calc > .fld input::placeholder { color: var(--muted); opacity: 1; }
+.price-review .price-board .calc > .fld .fmsg { grid-column: 1; margin: 0; padding-left: 32px; }
+.price-step { display: inline-grid; place-items: center; width: 24px; height: 24px; margin-right: 8px; border-radius: 50%; background: #d6eaff; color: #0d4276; }
+.price-role-option, .price-role-list { padding: 10px 14px; border: 1px solid var(--line); border-radius: 9px; }
+.price-role-option summary, .price-role-list summary { cursor: pointer; font-weight: 600; }
+.price-role-option[open] summary { margin-bottom: 12px; }
+.price-role-option select { border-radius: 8px; min-width: 0; }
+.price-role-list { margin-top: 18px; }
+.price-review .price-board .res { align-content: start; gap: 14px; }
+.price-review .price-board .res h3 { color: #f1f6ff; margin: 0; }
+.price-review .price-board .res .fine { margin: 0; }
+.price-review .price-board .res .rp { color: #c4d8ee; }
+.price-review .res .diff[data-sign="neg"] .rn { color: #ffc1b8; }
+.price-review .assume dl { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+@media (max-width: 850px) {
+  .price-review .price-board { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 490px) {
+  .price-review .price-board .calc > .fld { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .price-review .price-board .calc > .fld input { grid-area: auto; }
+  .price-review .price-board .calc > .fld .fmsg { padding-left: 0; }
+}
