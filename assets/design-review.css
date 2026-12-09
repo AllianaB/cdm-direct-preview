@@ -1,0 +1,16 @@
+/* Give the four homepage screenshots enough space for a side-by-side review. */
+.hub .homepage-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hub .homepage-gallery .thumb,
+.hub .homepage-gallery .thumb img { aspect-ratio: 8 / 5; }
+@media (max-width: 620px) { .hub .homepage-gallery { grid-template-columns: minmax(0, 1fr); } }
+
+/* Design 1 pricing uses the same dark surfaces as its other homepage sections. */
+.d1 .refresh-home .price-prev { background: var(--field); color: var(--ink); }
+.d1 .refresh-home .price-prev .mr {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--line);
+  border-radius: 12px;
+}
+.d1 .refresh-home .price-prev .mr .tbc { color: var(--muted); }
+.d1 .refresh-home .price-prev .mr a { color: var(--link); }
