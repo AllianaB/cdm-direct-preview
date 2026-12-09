@@ -1,16 +1,24 @@
-/* A single row of client marks, with buttons and native touch scrolling. */
-.client-carousel .client-carousel-head { display: flex; gap: 8px 16px; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+/* The static row stays scrollable when motion is reduced or JavaScript is unavailable. */
+.client-carousel .client-carousel-head { margin-bottom: 8px; }
 .client-carousel .client-carousel-head h2 { margin: 0; text-align: left; }
-.client-scroll-controls:not([hidden]) { display: flex; gap: 6px; }
-.client-scroll-controls button {
-  width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%;
-  background: transparent; color: inherit; font: inherit; cursor: pointer;
-}
-.client-scroll-controls button:disabled { opacity: .5; cursor: default; }
 .client-scroll-window { overflow-x: auto; scroll-snap-type: x proximity; border-radius: 12px; }
 .client-logo-row {
   display: flex; gap: 9px; list-style: none; margin: 0; width: max-content;
-  min-width: 100%; padding: 3px 0 7px;
+  padding: 3px 9px 7px 0;
+}
+.client-logo-track { display: flex; width: max-content; }
+.client-logo-track > [aria-hidden="true"] { display: none; }
+@keyframes clients-drift-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .client-scroll-window:has(.client-logo-track):not(:focus-within) { overflow: hidden; }
+  .client-scroll-window:not(:focus-within) .client-logo-track { animation: clients-drift-right 58s linear infinite; }
+  .client-scroll-window:not(:focus-within) .client-logo-track > [aria-hidden="true"] { display: flex; }
+}
+@media (hover: hover) {
+  .client-scroll-window:hover .client-logo-track { animation-play-state: paused; }
 }
 .client-logo-row li {
   display: grid; place-items: center; flex: 0 0 clamp(116px, 13vw, 150px);
