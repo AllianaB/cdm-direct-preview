@@ -2,13 +2,6 @@
 .d5i { --accent: #1A9CFF; --link: #1677c8; --paper: #eef6fe; --line: #d3e3f2; background: #f5faff; }
 .d5i .site-w { background: #f5faff; }
 
-/* Header: same pill nav and big Build your team button, on a solid navy band */
-.d5i .horizon-header { position: sticky; top: 0; z-index: 40; background: #0d1526; }
-.d5i .horizon-header .sh-in { margin: 0 auto; width: min(100% - 48px, 1320px); min-height: 84px; padding: 0; }
-@media (max-width: 850px) {
-  .d5i .horizon-header .sh-in { width: calc(100% - 28px); min-height: 70px; }
-  .d5i .horizon-header .nav.open { inset: 72px 0 auto; }
-}
 
 /* Type: sentence case, Open Horizon weights */
 .d5i h1 { font-weight: 560; letter-spacing: -.05em; line-height: 1.02; text-transform: none; }
@@ -53,7 +46,6 @@
 
 /* Framed like the homepage: rounded white card on the light-blue page */
 .d5i .horizon-frame { background: #f5faff; }
-.d5i .horizon-frame .horizon-header { border-radius: 19px 19px 0 0; }
 .d5i .horizon-frame main > section:first-child.hero { border-radius: 0 0 19px 19px; }
 .d5i .site-w { background: #e6f2fd; }
 .d5i .horizon-frame main > section:last-child { border-radius: 0 0 19px 19px; }
