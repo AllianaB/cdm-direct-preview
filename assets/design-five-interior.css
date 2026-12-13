@@ -1,0 +1,52 @@
+/* Design 5 · interior pages (Open Horizon treatment on the shared templates) */
+.d5i { --accent: #1A9CFF; --link: #1677c8; --paper: #eef6fe; --line: #d3e3f2; background: #f5faff; }
+.d5i .site-w { background: #f5faff; }
+
+/* Header: same pill nav and big Build your team button, on a solid navy band */
+.d5i .horizon-header { position: sticky; top: 0; z-index: 40; background: #0d1526; }
+.d5i .horizon-header .sh-in { margin: 0 auto; width: min(100% - 48px, 1320px); min-height: 84px; padding: 0; }
+@media (max-width: 850px) {
+  .d5i .horizon-header .sh-in { width: calc(100% - 28px); min-height: 70px; }
+  .d5i .horizon-header .nav.open { inset: 72px 0 auto; }
+}
+
+/* Type: sentence case, Open Horizon weights */
+.d5i h1 { font-weight: 560; letter-spacing: -.05em; line-height: 1.02; text-transform: none; }
+.d5i h2 { font-weight: 600; letter-spacing: -.04em; text-transform: none; }
+.d5i .lbl { color: #176099; }
+
+/* Hero band: deep navy with a soft horizon gradient, rounded photo */
+.d5i .hero.band { background: linear-gradient(180deg, #0d1526 0%, #132a47 100%); color: #f5faff; }
+.d5i .hero.band h1, .d5i .hero.band .lead, .d5i .hero.band .lbl { color: #f5faff; }
+.d5i .hero.band .lead { color: #d7e8f8; }
+.d5i .hero.band .lbl { color: #8fd0ff; }
+.d5i .hero .crumb a, .d5i .hero .crumb span { color: #c6dcf1; }
+.d5i .hero .facts dt { color: #8fd0ff; } .d5i .hero .facts dd { color: #f5faff; }
+
+/* Buttons and links */
+.d5i .btn, .d5i .btn2 { border-radius: 12px; text-transform: none; letter-spacing: 0; font-weight: 700; }
+.d5i .btn { background: #1A9CFF; border-color: #1A9CFF; color: #fff; }
+.d5i .btn:hover { background: #47b0ff; border-color: #47b0ff; }
+.d5i .btn::after { content: none; }
+.d5i .hero .btn2, .d5i .cta-b .btn2 { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .6); }
+.d5i .tl, .d5i main a:not(.btn):not(.btn2) { color: #1677c8; }
+.d5i .hero .tl, .d5i .hero a.tl { color: #bfe3ff; }
+
+/* Cards, photos, panels: rounded like the homepage */
+.d5i .ph-in, .d5i .ph img, .d5i .rc, .d5i .mr, .d5i .rcards article, .d5i .cards article, .d5i .jobs li, .d5i .opc,
+.d5i .calc, .d5i .bk, .d5i .done, .d5i .guide, .d5i .fig-b, .d5i .faq details, .d5i .related a, .d5i .chips li,
+.d5i table, .d5i .tbl, .d5i .example, .d5i .note, .d5i .specialist-card { border-radius: 14px; }
+.d5i .ph-in { overflow: hidden; }
+.d5i .band.alt, .d5i .band.paper { background: #e6f2fd; }
+.d5i .rc, .d5i .mr, .d5i .jobs li { background: #fff; border-color: #d3e3f2; }
+.d5i input, .d5i select, .d5i textarea { border-radius: 10px; }
+
+/* Final CTA band matches the homepage close */
+.d5i .cta-b { background: #10213a; color: #f4faff; }
+.d5i .cta-b h2 { color: #fff; } .d5i .cta-b p { color: #d1e4f7; }
+
+/* Footer keeps the brand gradient rule */
+.d5i .sf { border-top: 0; }
+.d5i .calc label { color: #f5faff; font-weight: 650; }
+.d5i .calc .fmsg { color: #b9d3ec; }
+.d5i .calc input, .d5i .calc select { color: #0d1526; }

@@ -132,3 +132,4 @@
   .h5-figs { grid-template-columns: 1fr 1fr 1fr; }
 }
 .h5-jr .jr::before { right: calc((100% - 56px) / 5 - 36px); }
+.d5 .dd-b { line-height: 21.6px; min-height: 43.6px; } .d5 .horizon-header .nav > ul > li { display: flex; align-items: center; }
