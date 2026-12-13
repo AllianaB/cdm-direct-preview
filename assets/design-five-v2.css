@@ -207,3 +207,7 @@
 .h5-why-g li:not(:has(p)) { display: flex; gap: 14px; align-items: center; padding: 18px 20px; }
 .h5-why-g li:not(:has(p)) .ico { margin: 0; width: 38px; height: 38px; padding: 8px; flex: none; }
 .h5-why-g li:not(:has(p)) h3 { font-size: 17px; margin: 0; }
+/* Real-site view: no review chrome or photo credits */
+[data-real] .rbar, [data-real] .ph-credit, [data-real] .ph .lab { display: none !important; }
+[data-real] { --rb: 0px; }
+[data-real] .horizon-frame { margin-top: clamp(10px, 2vw, 24px); }
