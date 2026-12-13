@@ -50,3 +50,11 @@
 .d5i .calc label { color: #f5faff; font-weight: 650; }
 .d5i .calc .fmsg { color: #b9d3ec; }
 .d5i .calc input, .d5i .calc select { color: #0d1526; }
+
+/* Framed like the homepage: rounded white card on the light-blue page */
+.d5i .horizon-frame { background: #f5faff; }
+.d5i .horizon-frame .horizon-header { border-radius: 19px 19px 0 0; }
+.d5i .horizon-frame main > section:first-child.hero { border-radius: 0 0 19px 19px; }
+.d5i .site-w { background: #e6f2fd; }
+.d5i .horizon-frame main > section:last-child { border-radius: 0 0 19px 19px; }
+.d5i .sf { margin-top: 0; }
