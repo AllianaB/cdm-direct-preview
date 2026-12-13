@@ -211,3 +211,29 @@
 [data-real] .rbar, [data-real] .ph-credit, [data-real] .ph .lab { display: none !important; }
 [data-real] { --rb: 0px; }
 [data-real] .horizon-frame { margin-top: clamp(10px, 2vw, 24px); }
+
+/* ===== Full-width real-site layout (13 Dec, ICA Partners reference) ===== */
+[data-real] { --gut: clamp(8px, 1.1vw, 18px); --side: max(clamp(20px, 6vw, 120px), calc((100% - 1440px) / 2)); }
+body[data-real], [data-real] .site.d5 { background: #f5faff; }
+[data-real] .horizon-frame { width: auto !important; max-width: none !important; margin: var(--gut) var(--gut) 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: transparent !important; overflow: visible !important; }
+[data-real] .horizon-frame > main { border-radius: 0 !important; overflow: visible !important; }
+[data-real] .horizon-frame > main > :first-child { border-radius: 24px !important; overflow: hidden; }
+[data-real] .horizon-frame > main > :last-child { border-radius: 0 !important; }
+[data-real] .horizon-frame > .horizon-header { border-radius: 24px 24px 0 0; }
+[data-real] .horizon-frame > .horizon-header.is-stuck { border-radius: 0 0 18px 18px; }
+[data-real] .horizon-frame > .sf { border-radius: 24px; margin: var(--gut) 0; }
+/* wider content, same side inset as the hero */
+[data-real] .horizon-header .sh-in { margin-inline: calc(var(--side) - 8px) !important; }
+[data-real] .horizon-hero-content { padding-inline: var(--side) !important; }
+[data-real] .horizon-hero { min-height: min(860px, calc(100vh - 2 * var(--gut))); }
+[data-real] .horizon-section { padding-inline: var(--side) !important; }
+[data-real] .wrap { max-width: 1440px !important; padding-inline: clamp(20px, 5vw, 64px); }
+[data-real] .horizon-frame > main > section.hero:first-child .wrap { padding-block: clamp(24px, 6vh, 70px) clamp(48px, 7vh, 88px); }
+[data-real] .horizon-frame > main > :not(:first-child) { margin-inline: calc(var(--gut) * -1); }
+html:has(body[data-real]) { background: #f5faff; }
+@media (max-width: 850px) {
+  [data-real] .horizon-header .sh-in { margin-inline: 16px !important; }
+  [data-real] .horizon-hero { min-height: 0; }
+  [data-real] .horizon-frame > main > :first-child { border-radius: 18px !important; }
+  [data-real] .horizon-frame > main > section.hero:first-child .wrap { padding-block: 0; }
+}
