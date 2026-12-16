@@ -335,3 +335,7 @@ ul.plain a{text-decoration:none}
 .evr img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:16px}
 .partner-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
 @media (max-width:800px){.evrow{grid-template-columns:1fr;gap:20px}}
+/* r3: events as 3-column cards */
+.evcard h3{font-size:20px}
+.evcard .gl{margin:4px 0 6px;width:72px}
+.evcard .evd{margin:0;flex:0 0 auto}
