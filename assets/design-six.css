@@ -303,3 +303,35 @@ ul.plain a{text-decoration:none}
 @media (max-width:700px){.logowall{grid-template-columns:repeat(3,1fr)}}
 .faq details ul.plain{margin:0 0 16px}
 .card.navy{background:var(--navy);border-color:var(--nline)}.card.navy p{color:var(--nmuted)}
+
+/* 17 Dec r2: AO list layouts */
+.heroc .wrap{text-align:center;padding-top:110px;padding-bottom:110px;max-width:980px}
+.heroc .intro{margin:0 auto}
+.hero.hsplit .ph3row{margin-top:0;max-width:none}
+.cscard,.bcard{background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(13,21,38,.08);overflow:hidden;display:flex;flex-direction:column}
+.cscard .lg{display:flex;align-items:center;justify-content:center;height:160px;background:var(--tint);text-decoration:none}
+.cscard .lg img{max-height:70px;max-width:70%}
+.cscard .lg span{font-weight:700;font-size:20px;text-align:center;color:var(--ink)}
+.cscard .lg small{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-top:4px}
+.cscard .b,.bcard .b{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cscard h3,.bcard h3{font-size:17px;margin:0}
+.cscard h3 a,.bcard h3 a{text-decoration:none}
+.cscard p,.bcard p{color:var(--muted);font-size:15px;margin:0;flex:1}
+.cscard .tl{align-self:flex-start}
+.bcard{padding:20px}
+.bcard img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.bcard .b{padding:24px 12px 8px}
+.bcard .btn{align-self:flex-start;min-height:40px;padding:8px 18px;font-size:14px}
+.ovl{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/9;text-decoration:none}
+.ovl img{width:100%;height:100%;object-fit:cover}
+.ovl::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,21,38,.9),rgba(13,21,38,.2))}
+.ovl span{position:absolute;left:24px;right:24px;bottom:22px;z-index:1;color:var(--nmuted);font-size:15px}
+.ovl b{display:block;color:var(--ntext);font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.evrow{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;padding:40px 0;border-top:1px solid var(--line)}
+.evd{font-size:15px;color:var(--muted);letter-spacing:.04em;margin:0 0 10px}
+.evrow h3{font-size:30px;font-weight:700}
+.gl{width:110px;height:3px;background:var(--orange);margin:16px 0 20px}
+.evrow p{color:var(--muted)}
+.evr img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:16px}
+.partner-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+@media (max-width:800px){.evrow{grid-template-columns:1fr;gap:20px}}
