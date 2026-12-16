@@ -285,3 +285,21 @@ form.f.sent .ok{display:block}
 .team-ph b{color:var(--ntext);font-size:18px}
 .team-ph span{font-size:14px;color:var(--ngrey)}
 @media (max-width:900px){.hero.hsplit .wrap{grid-template-columns:1fr;gap:32px;padding-top:56px;padding-bottom:56px}}
+
+/* 17 Dec match-up additions */
+.ph3row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;max-width:760px}
+.ph3{aspect-ratio:4/5;border:2px dashed var(--nline);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--ngrey);font-size:14px;font-weight:600}
+.cs-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:start}
+.cs-grid .prose{max-width:none}
+@media (max-width:900px){.cs-grid{grid-template-columns:1fr}}
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+ul.plain a{text-decoration:none}
+.card.navy h3{color:var(--ntext)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{font-weight:600;text-decoration:none}
+.logowall{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;align-items:center}
+.logowall img{max-height:34px;max-width:120px;margin:auto;filter:grayscale(1);opacity:.8}
+@media (max-width:700px){.logowall{grid-template-columns:repeat(3,1fr)}}
+.faq details ul.plain{margin:0 0 16px}
+.card.navy{background:var(--navy);border-color:var(--nline)}.card.navy p{color:var(--nmuted)}
