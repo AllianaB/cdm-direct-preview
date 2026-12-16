@@ -274,3 +274,14 @@ form.f.sent .ok{display:block}
 @media (max-width:560px){.d6f .top{grid-template-columns:1fr}.sec{padding:64px 0}}
 .mt{margin-top:40px}.c{text-align:center}
 .slot-note{font-size:13px;color:var(--muted)}
+
+/* Homepage hero (client feedback 16 Dec): solid navy, copy left, team photo right, as on Access Offshoring */
+.hero.hsplit .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero.hsplit::before{display:none}
+.team-ph{position:relative;margin:0;aspect-ratio:4/3}
+.team-ph .glow{position:absolute;inset:6% 4% 0 12%;border-radius:50% 50% 0 0;background:radial-gradient(circle at 50% 40%,rgba(102,224,255,.22),rgba(26,156,255,.10) 45%,transparent 70%)}
+.team-ph .box{position:relative;height:100%;border:2px dashed var(--nline);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--nmuted);text-align:center;padding:24px}
+.team-ph svg{width:48px;height:48px;color:var(--ngrey)}
+.team-ph b{color:var(--ntext);font-size:18px}
+.team-ph span{font-size:14px;color:var(--ngrey)}
+@media (max-width:900px){.hero.hsplit .wrap{grid-template-columns:1fr;gap:32px;padding-top:56px;padding-bottom:56px}}
